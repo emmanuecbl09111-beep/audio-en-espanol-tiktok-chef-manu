@@ -1,0 +1,7 @@
+# Archivos temporales del proceso
+*.wav
+*_orig.mp3
+*.json
+c.mp3
+nm.mp3
+.env
